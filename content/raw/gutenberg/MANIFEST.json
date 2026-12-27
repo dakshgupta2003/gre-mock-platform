@@ -1,0 +1,9 @@
+{
+  "source": "gutenberg",
+  "fetchedAt": "2026-12-25T20:39:45.090Z",
+  "catalogUrl": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz",
+  "catalogRows": 79823,
+  "shortlisted": 600,
+  "textFetchPolicy": "Fetch book text from https://aleph.gutenberg.org only, with a delay between requests. Never crawl www.gutenberg.org - its robot policy results in an IP block.",
+  "license": "catalog is public domain; texts are public domain in the US; Project Gutenberg name is a trademark and must be stripped"
+}

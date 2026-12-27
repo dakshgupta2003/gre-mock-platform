@@ -1,0 +1,632 @@
+{
+  "sectionKey": "q2",
+  "measure": "quant",
+  "sectionNumber": 2,
+  "tier": "medium",
+  "seed": "demo-001",
+  "questionCount": 15,
+  "timeMinutes": 26,
+  "questions": [
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q1",
+      "seed": 59236400,
+      "difficulty": "easy",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>220</td><td>360</td><td>220</td><td>910</td></tr><tr><td>South</td><td>710</td><td>380</td><td>430</td><td>340</td></tr><tr><td>East</td><td>760</td><td>470</td><td>820</td><td>360</td></tr></tbody></table><p>From 2023 to 2024, units sold in the East region changed by approximately what percent?</p>",
+      "explanationHtml": "The East region went from 820 to 360, a change of -460. Percent change divides by the <em>original</em> value: -460 / 820 = -56.1%. Dividing by the new value 360 is the trap.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "-460%"
+        },
+        {
+          "id": "B",
+          "html": "-56.1%"
+        },
+        {
+          "id": "C",
+          "html": "-28%"
+        },
+        {
+          "id": "D",
+          "html": "-127.8%"
+        },
+        {
+          "id": "E",
+          "html": "56.1%"
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "correctValue": -56.1
+      },
+      "position": 1,
+      "id": "demo-001-q2-1"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q2",
+      "seed": 59236401,
+      "difficulty": "easy",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>220</td><td>360</td><td>220</td><td>910</td></tr><tr><td>South</td><td>710</td><td>380</td><td>430</td><td>340</td></tr><tr><td>East</td><td>760</td><td>470</td><td>820</td><td>360</td></tr></tbody></table><p>What was the total number of units sold across all three regions in the year with the greatest combined sales?</p>",
+      "explanationHtml": "Column totals are 2021: 1690, 2022: 1210, 2023: 1470, 2024: 1610. The greatest is 2021 with 1690. Reading across a row instead of down a column is the error to avoid.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 1690,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 1690
+      },
+      "position": 2,
+      "id": "demo-001-q2-2"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.line-slope",
+      "seed": 420984055,
+      "difficulty": "easy",
+      "contentArea": "algebra.coordinate-geometry",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "In the <em>xy</em>-plane, what is the slope of the line through the points (-8, -6) and (-4, -1)?",
+      "explanationHtml": "Slope is the change in <em>y</em> over the change in <em>x</em>: (-1 &minus; -6) / (-4 &minus; -8) = 5/4 = 5/4. Inverting the fraction gives the reciprocal, a distractor above.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "0.5833"
+        },
+        {
+          "id": "B",
+          "html": "0.8"
+        },
+        {
+          "id": "C",
+          "html": "2.25"
+        },
+        {
+          "id": "D",
+          "html": "1.25"
+        },
+        {
+          "id": "E",
+          "html": "-1.25"
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "correctValue": 1.25
+      },
+      "position": 3,
+      "id": "demo-001-q2-3"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.combinations",
+      "seed": 128545501,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.counting",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A committee of 3 people is to be chosen from a group of 7 people. How many different committees are possible?",
+      "explanationHtml": "A committee is unordered, so this is a combination: C(7, 3) = 7! / (3! &times; 4!) = 35. If order mattered it would be P(7, 3) = 210, which is the distractor to reject. The word \"committee\" is the signal that order is irrelevant.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "210"
+        },
+        {
+          "id": "B",
+          "html": "6"
+        },
+        {
+          "id": "C",
+          "html": "21"
+        },
+        {
+          "id": "D",
+          "html": "42"
+        },
+        {
+          "id": "E",
+          "html": "35"
+        }
+      ],
+      "answer": {
+        "correct": "E"
+      },
+      "_derived": {
+        "correctValue": 35
+      },
+      "position": 4,
+      "id": "demo-001-q2-4"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.exponent-rules",
+      "seed": 490611393,
+      "difficulty": "medium",
+      "contentArea": "algebra.exponents",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "What is the value of 3<sup>4</sup> &divide; 3<sup>4</sup>?",
+      "explanationHtml": "Dividing powers of the same base subtracts the exponents: 3<sup>4</sup> &divide; 3<sup>4</sup> = 3<sup>4 &minus; 4</sup> = 3<sup>0</sup> = 1. Dividing the exponents (4 &divide; 4) is the error to avoid.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "2"
+        },
+        {
+          "id": "B",
+          "html": "43046721"
+        },
+        {
+          "id": "C",
+          "html": "0"
+        },
+        {
+          "id": "D",
+          "html": "1"
+        },
+        {
+          "id": "E",
+          "html": "6561"
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "correctValue": 1
+      },
+      "position": 5,
+      "id": "demo-001-q2-5"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.weighted-average",
+      "seed": 334071791,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.statistics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "One class of 8 students has an average score of 85. Another class of 29 students has an average score of 93. What is the average score of all 37 students combined?",
+      "explanationHtml": "Weight by group size, do not average the averages. Total points are 8 &times; 85 + 29 &times; 93 = 3377, over 37 students, giving 91.27. The plain average of 85 and 93 is 89, which is only correct when the groups are the same size.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "178"
+        },
+        {
+          "id": "B",
+          "html": "92.27"
+        },
+        {
+          "id": "C",
+          "html": "91.27"
+        },
+        {
+          "id": "D",
+          "html": "89"
+        },
+        {
+          "id": "E",
+          "html": "8"
+        }
+      ],
+      "answer": {
+        "correct": "C"
+      },
+      "_derived": {
+        "correctValue": 91.27
+      },
+      "position": 6,
+      "id": "demo-001-q2-6"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.absolute-value",
+      "seed": 728686235,
+      "difficulty": "medium",
+      "contentArea": "algebra.absolute-value",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Select <strong>all</strong> values of <em>x</em> for which |<em>x</em> + 6| = 9.",
+      "explanationHtml": "An absolute value equation splits into two cases. <em>x</em> + 6 = 9 gives <em>x</em> = 3, and <em>x</em> + 6 = &minus;9 gives <em>x</em> = -15. Both are solutions; solving only the positive case is the usual omission.",
+      "type": "multiple_choice_multi",
+      "choices": [
+        {
+          "id": "A",
+          "html": "3"
+        },
+        {
+          "id": "B",
+          "html": "-15"
+        },
+        {
+          "id": "C",
+          "html": "-3"
+        },
+        {
+          "id": "D",
+          "html": "15"
+        },
+        {
+          "id": "E",
+          "html": "-9"
+        },
+        {
+          "id": "F",
+          "html": "9"
+        }
+      ],
+      "answer": {
+        "correct": [
+          "A",
+          "B"
+        ]
+      },
+      "_derived": {
+        "correctValues": [
+          -15,
+          3
+        ]
+      },
+      "position": 7,
+      "id": "demo-001-q2-7"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.quadratic-roots",
+      "seed": 545642995,
+      "difficulty": "medium",
+      "contentArea": "algebra.quadratics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Select <strong>all</strong> values of <em>x</em> that satisfy <em>x</em><sup>2</sup> + 2<em>x</em> &minus; 24 = 0.",
+      "explanationHtml": "Factor: <em>x</em><sup>2</sup> + 2<em>x</em> &minus; 24 = (<em>x</em> &minus; 4)(<em>x</em> + 6). Setting each factor to zero gives <em>x</em> = -6 and <em>x</em> = 4. Both roots must be selected; this is scored all-or-nothing.",
+      "type": "multiple_choice_multi",
+      "choices": [
+        {
+          "id": "A",
+          "html": "-2"
+        },
+        {
+          "id": "B",
+          "html": "24"
+        },
+        {
+          "id": "C",
+          "html": "-24"
+        },
+        {
+          "id": "D",
+          "html": "-6"
+        },
+        {
+          "id": "E",
+          "html": "2"
+        },
+        {
+          "id": "F",
+          "html": "4"
+        }
+      ],
+      "answer": {
+        "correct": [
+          "D",
+          "F"
+        ]
+      },
+      "_derived": {
+        "correctValues": [
+          -6,
+          4
+        ]
+      },
+      "position": 8,
+      "id": "demo-001-q2-8"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.work-rate",
+      "seed": 134856962,
+      "difficulty": "medium",
+      "contentArea": "arithmetic.rates",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Machine A can complete a job alone in 8 hours. Machine B can complete the same job alone in 6 hours. Working together at these constant rates, how many hours do they take to complete the job?",
+      "explanationHtml": "Add rates, not times. A works at 1/8 of the job per hour and B at 1/6, so together they do 1/8 + 1/6 = <sup>7</sup>&frasl;<sub>24</sub> per hour. The time is the reciprocal: 3.429 hours. Averaging 8 and 6 is the classic mistake.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "6.86"
+        },
+        {
+          "id": "B",
+          "html": "7"
+        },
+        {
+          "id": "C",
+          "html": "2"
+        },
+        {
+          "id": "D",
+          "html": "14"
+        },
+        {
+          "id": "E",
+          "html": "3.43"
+        }
+      ],
+      "answer": {
+        "correct": "E"
+      },
+      "_derived": {
+        "correctValue": 3.429
+      },
+      "position": 9,
+      "id": "demo-001-q2-9"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.mean-vs-median",
+      "seed": 982924543,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.statistics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "List <em>L</em> consists of the numbers 10, 15, 14, 13, 11, 15, 185.",
+      "explanationHtml": "The mean is 10 + 15 + 14 + 13 + 11 + 15 + 185 divided by 7, which is 37.571. Sorting gives 10, 11, 13, 14, 15, 15, 185, so the median is 14. Since 37.571 > 14, Quantity A is greater. A single large value drags the mean but barely moves the median, which is the whole idea being tested.",
+      "type": "quantitative_comparison",
+      "quantityA": "The average (arithmetic mean) of the numbers in <em>L</em>",
+      "quantityB": "The median of the numbers in <em>L</em>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "A"
+      },
+      "_derived": {
+        "a": 37.57142857142857,
+        "b": 14
+      },
+      "position": 10,
+      "id": "demo-001-q2-10"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.qc-expression-unknown",
+      "seed": 849787950,
+      "difficulty": "hard",
+      "contentArea": "algebra.inequalities",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<em>x</em> &gt; 0",
+      "explanationHtml": "Positivity is not enough. For <em>x</em> = 0.5, <em>x</em><sup>2</sup> = 0.25, so A is greater. For <em>x</em> = 3, <em>x</em><sup>2</sup> = 9, so B is greater. Squaring only increases a number when it is greater than 1, and the constraint allows both sides of 1, so the relationship cannot be determined. Testing only integers is what hides this.",
+      "type": "quantitative_comparison",
+      "quantityA": "<em>x</em>",
+      "quantityB": "<em>x</em><sup>2</sup>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "witnesses": [
+          {
+            "a": 0.5,
+            "b": 0.25
+          },
+          {
+            "a": 3,
+            "b": 9
+          }
+        ]
+      },
+      "position": 11,
+      "id": "demo-001-q2-11"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.two-equations",
+      "seed": 355201622,
+      "difficulty": "medium",
+      "contentArea": "algebra.systems",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "If 2<em>x</em> + 4<em>y</em> = 22 and 2<em>x</em> + 6<em>y</em> = 34, what is the value of <em>x</em> + <em>y</em>?",
+      "explanationHtml": "Eliminate one variable: multiplying the first equation by 6 and the second by 4 and subtracting removes <em>y</em>, giving <em>x</em> = -1. Substituting back gives <em>y</em> = 6. So <em>x</em> + <em>y</em> = 5. When a question asks only for <em>x</em> + <em>y</em>, adding the two equations sometimes gets there in one step.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 5,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 5
+      },
+      "position": 12,
+      "id": "demo-001-q2-12"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.ratio-split",
+      "seed": 105147231,
+      "difficulty": "easy",
+      "contentArea": "arithmetic.ratios",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A sum of 99 is divided between two people in the ratio 4 : 7. How much does the person with the larger share receive?",
+      "explanationHtml": "The ratio splits the sum into 4 + 7 = 11 equal parts, so each part is 99 &divide; 11 = 9. The larger share is 7 parts, which is 7 &times; 9 = 63.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 63,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 63
+      },
+      "position": 13,
+      "id": "demo-001-q2-13"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.qc-linear-determined",
+      "seed": 85648862,
+      "difficulty": "medium",
+      "contentArea": "algebra.linear-equations",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "5<em>x</em> + 5 = 30",
+      "explanationHtml": "Solve first: 5<em>x</em> = 25, so <em>x</em> = 5. Comparing 5 with 5: they are equal. The equation fully determines <em>x</em>, so D is wrong here however tempting an unknown looks.",
+      "type": "quantitative_comparison",
+      "quantityA": "<em>x</em>",
+      "quantityB": "5",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "C"
+      },
+      "_derived": {
+        "a": 5,
+        "b": 5
+      },
+      "position": 14,
+      "id": "demo-001-q2-14"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.fraction-compare",
+      "seed": 517442830,
+      "difficulty": "easy",
+      "contentArea": "arithmetic.fractions",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "",
+      "explanationHtml": "Cross-multiply: 3 &times; 12 = 36 and 8 &times; 6 = 48. Since 36 < 48, Quantity B is greater. Cross-multiplication is safe here because both denominators are positive.",
+      "type": "quantitative_comparison",
+      "quantityA": "<sup>1</sup>&frasl;<sub>2</sub>",
+      "quantityB": "<sup>2</sup>&frasl;<sub>3</sub>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "a": 0.5,
+        "b": 0.6666666666666666
+      },
+      "position": 15,
+      "id": "demo-001-q2-15"
+    }
+  ],
+  "mix": {
+    "multiple_choice_single": 6,
+    "numeric_entry": 3,
+    "multiple_choice_multi": 2,
+    "quantitative_comparison": 4
+  }
+}

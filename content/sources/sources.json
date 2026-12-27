@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "validatedOn": "2026-12-26",
+  "sources": [
+    {
+      "id": "europepmc",
+      "name": "Europe PMC open-access articles",
+      "role": "rc_passage_science",
+      "license": "per-article; filtered to CC BY and CC0",
+      "licenseUrl": "https://europepmc.org/Copyright",
+      "attributionRequired": true,
+      "commercialOk": true,
+      "shareAlike": false,
+      "access": "rest-api",
+      "endpoints": {
+        "search": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "fullText": "https://www.ebi.ac.uk/europepmc/webservices/rest/{PMCID}/fullTextXML"
+      },
+      "licenseFilterQuery": "(LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND OPEN_ACCESS:y AND IN_EPMC:y AND HAS_FT:y",
+      "verified": { "on": "2026-12-26", "result": "HTTP 200, 94KB article XML" },
+      "verdict": "USE"
+    },
+    {
+      "id": "pmc_oa_bulk",
+      "name": "PubMed Central OA Subset bulk packages",
+      "role": "rc_passage_science_fallback",
+      "license": "split commercial / non-commercial / unclear",
+      "access": "ftp-bulk",
+      "verified": { "on": "2026-12-26", "result": "legacy oa.fcgi returns HTML; NCBI announced 2026 distribution changes" },
+      "verdict": "FALLBACK_ONLY"
+    },
+    {
+      "id": "wikisource",
+      "name": "Wikisource",
+      "role": "rc_passage_humanities",
+      "license": "CC BY-SA 4.0 site text; most useful content is public domain transcription",
+      "attributionRequired": true,
+      "commercialOk": true,
+      "shareAlike": true,
+      "access": "mediawiki-api",
+      "endpoints": { "api": "https://en.wikisource.org/w/api.php" },
+      "verified": { "on": "2026-12-26", "result": "HTTP 200 JSON" },
+      "verdict": "USE_SA"
+    },
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "role": "rc_passage_humanities",
+      "license": "underlying texts public domain in US; PG trademark must be stripped",
+      "licenseUrl": "https://www.gutenberg.org/policy/license.html",
+      "attributionRequired": false,
+      "commercialOk": true,
+      "shareAlike": false,
+      "access": "catalog-csv-then-mirror",
+      "endpoints": {
+        "catalog": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz",
+        "mirrors": ["https://aleph.gutenberg.org", "https://gutenberg.pglaf.org"]
+      },
+      "robotsPolicy": "www.gutenberg.org blocks automated access; use mirrors for text",
+      "verified": { "on": "2026-12-26", "result": "catalog HTTP 200, 5.6MB" },
+      "verdict": "USE_MIRROR_ONLY"
+    },
+    {
+      "id": "standardebooks",
+      "name": "Standard Ebooks",
+      "role": "rc_passage_humanities_low_priority",
+      "license": "public-domain texts with project typographic corrections",
+      "access": "atom-feed",
+      "endpoints": { "newReleases": "https://standardebooks.org/feeds/atom/new-releases" },
+      "notes": "bulk downloads and other OPDS feeds are paid Patrons Circle only",
+      "verified": { "on": "2026-12-26", "result": "HTTP 200, 60KB" },
+      "verdict": "USE_FEED_ONLY"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "role": "rc_passage_science",
+      "license": "majority under arXiv perpetual non-exclusive license, which grants NO reuse rights",
+      "licenseUrl": "https://info.arxiv.org/help/license/",
+      "verdict": "AVOID",
+      "reason": "only a CC-licensed minority is reusable; Europe PMC gives a clean CC-BY-only query instead"
+    },
+    {
+      "id": "openstax",
+      "name": "OpenStax",
+      "role": "quant_calibration",
+      "license": "CC BY-NC-SA 4.0 for Prealgebra 2e as of 2026-06-29; per-title, recently changed",
+      "licenseUrl": "https://openstax.org/books/prealgebra-2e/pages/preface",
+      "commercialOk": false,
+      "shareAlike": true,
+      "verified": { "on": "2026-12-26", "result": "live preface states CC BY-NC-SA 4.0, contradicting search snippets and Wikipedia" },
+      "verdict": "REFERENCE_ONLY"
+    },
+    {
+      "id": "illustrative_math_2019",
+      "name": "Illustrative Mathematics K-12 Math (2019-2021 edition)",
+      "role": "quant_problem_ideas",
+      "license": "CC BY 4.0",
+      "commercialOk": true,
+      "shareAlike": false,
+      "notes": "IM v.360 (2024) is CC BY-NC 4.0 - different edition, different license. Trademarks excluded.",
+      "verdict": "USE"
+    },
+    {
+      "id": "open_up_resources",
+      "name": "Open Up Resources",
+      "role": "quant_problem_ideas",
+      "license": "CC BY 4.0 except name, logo, covers",
+      "commercialOk": true,
+      "verdict": "USE"
+    },
+    {
+      "id": "ck12_khan",
+      "name": "CK-12 and Khan Academy exercises",
+      "role": "quant_problem_ideas",
+      "license": "CC BY-NC (CK-12) and CC BY-NC-SA (Khan)",
+      "commercialOk": false,
+      "verdict": "USE_NC"
+    },
+    {
+      "id": "oewn",
+      "name": "Open English WordNet",
+      "role": "vocabulary",
+      "license": "CC BY 4.0",
+      "attributionRequired": true,
+      "commercialOk": true,
+      "shareAlike": false,
+      "access": "file-download",
+      "endpoints": { "release": "https://en-word.net/static/english-wordnet-2024.xml.gz" },
+      "verified": { "on": "2026-12-26", "result": "HTTP 301 to gzip" },
+      "verdict": "USE"
+    },
+    {
+      "id": "princeton_wordnet",
+      "name": "Princeton WordNet 3.0",
+      "role": "vocabulary",
+      "license": "WordNet License (OSI-approved, permissive); keep copyright notice and disclaimer",
+      "licenseUrl": "https://spdx.org/licenses/WordNet.html",
+      "commercialOk": true,
+      "verdict": "USE"
+    },
+    {
+      "id": "wiktionary",
+      "name": "Wiktionary (via wiktextract / kaikki.org)",
+      "role": "vocabulary",
+      "license": "CC BY-SA (upstream); kaikki.org's own terms unconfirmed",
+      "shareAlike": true,
+      "verdict": "USE_SA_UNVERIFIED"
+    },
+    {
+      "id": "gcide",
+      "name": "GCIDE / Webster's 1913 machine-readable",
+      "role": "vocabulary",
+      "license": "GNU GPL (v3-or-later per GNU; v2-or-later per Debian)",
+      "verdict": "AVOID",
+      "reason": "GPL copyleft on data pulled into an application; Open English WordNet is CC BY and solves the same need"
+    },
+    {
+      "id": "worldbank",
+      "name": "World Bank Open Data",
+      "role": "di_stimulus",
+      "license": "CC BY 4.0 plus no-endorsement term and prescribed attribution format",
+      "licenseUrl": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "attributionFormat": "The World Bank: Dataset name: Data source (if known)",
+      "commercialOk": true,
+      "access": "rest-api",
+      "endpoints": { "indicator": "https://api.worldbank.org/v2/country/{iso}/indicator/{code}?format=json" },
+      "verified": { "on": "2026-12-26", "result": "blocked by this machine's sandbox allowlist (curl 43), not by the service" },
+      "verdict": "USE"
+    },
+    {
+      "id": "owid",
+      "name": "Our World in Data",
+      "role": "di_stimulus",
+      "license": "CC BY for OWID's own work; third-party series keep original provider terms",
+      "commercialOk": true,
+      "notes": "most series are WHO/UN/World Bank pass-through; attribute both OWID and origin",
+      "verified": { "on": "2026-12-26", "result": "blocked by sandbox allowlist, not by the service" },
+      "verdict": "USE_PASSTHROUGH"
+    },
+    {
+      "id": "us_federal_data",
+      "name": "US federal data (Census, BLS, NOAA, USGS)",
+      "role": "di_stimulus",
+      "license": "public domain by statute",
+      "commercialOk": true,
+      "verdict": "USE"
+    },
+    {
+      "id": "ets",
+      "name": "ETS GRE materials",
+      "role": "link_out_only",
+      "license": "all rights reserved",
+      "verdict": "NEVER_IMPORT",
+      "notes": "Issue pool published at https://www.ets.org/pdfs/gre/issue-pool.pdf for practice; link to it, do not store it. Format facts and public AWA score-level descriptions are safe to use."
+    },
+    {
+      "id": "quant_templates",
+      "name": "Parametrized quant templates (authored in-repo)",
+      "role": "quant_primary",
+      "license": "owned",
+      "commercialOk": true,
+      "verdict": "USE",
+      "notes": "primary quant source; solver computes the key so answers cannot be wrong; infinite fresh items"
+    }
+  ],
+  "blockedInSandbox": [
+    "en.wikipedia.org", "api.worldbank.org", "ourworldindata.org",
+    "doaj.org", "api.github.com", "gutendex.com"
+  ]
+}

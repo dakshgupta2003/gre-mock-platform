@@ -1,0 +1,494 @@
+{
+  "sectionKey": "q1",
+  "measure": "quant",
+  "sectionNumber": 1,
+  "tier": "hard",
+  "seed": "demo-002",
+  "questionCount": 12,
+  "timeMinutes": 21,
+  "questions": [
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q1",
+      "seed": 247142132,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>600</td><td>450</td><td>590</td><td>660</td></tr><tr><td>South</td><td>310</td><td>580</td><td>500</td><td>890</td></tr><tr><td>East</td><td>630</td><td>670</td><td>510</td><td>820</td></tr></tbody></table><p>From 2022 to 2023, units sold in the East region changed by approximately what percent?</p>",
+      "explanationHtml": "The East region went from 670 to 510, a change of -160. Percent change divides by the <em>original</em> value: -160 / 670 = -23.9%. Dividing by the new value 510 is the trap.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "-11.9%"
+        },
+        {
+          "id": "B",
+          "html": "-23.9%"
+        },
+        {
+          "id": "C",
+          "html": "-31.4%"
+        },
+        {
+          "id": "D",
+          "html": "-160%"
+        },
+        {
+          "id": "E",
+          "html": "23.9%"
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "correctValue": -23.9
+      },
+      "position": 1,
+      "id": "demo-002-q1-1"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q2",
+      "seed": 247142133,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>600</td><td>450</td><td>590</td><td>660</td></tr><tr><td>South</td><td>310</td><td>580</td><td>500</td><td>890</td></tr><tr><td>East</td><td>630</td><td>670</td><td>510</td><td>820</td></tr></tbody></table><p>What was the total number of units sold across all three regions in the year with the greatest combined sales?</p>",
+      "explanationHtml": "Column totals are 2021: 1540, 2022: 1700, 2023: 1600, 2024: 2370. The greatest is 2024 with 2370. Reading across a row instead of down a column is the error to avoid.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 2370,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 2370
+      },
+      "position": 2,
+      "id": "demo-002-q1-2"
+    },
+    {
+      "measure": "quant",
+      "templateId": "geo.circle-area-circumference",
+      "seed": 688679973,
+      "difficulty": "easy",
+      "contentArea": "geometry.circles",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A circle has radius 4. What is its area?",
+      "explanationHtml": "Area is &pi;<em>r</em><sup>2</sup> = 16&pi; and circumference is 2&pi;<em>r</em> = 8&pi;. The question asks for the area, so the answer is 16&pi; &asymp; 50.27. Mixing the two formulas is the distractor above.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "16&pi;"
+        },
+        {
+          "id": "B",
+          "html": "8&pi;"
+        },
+        {
+          "id": "C",
+          "html": "4&pi;"
+        },
+        {
+          "id": "D",
+          "html": "32&pi;"
+        },
+        {
+          "id": "E",
+          "html": "20&pi;"
+        }
+      ],
+      "answer": {
+        "correct": "A"
+      },
+      "_derived": {
+        "correctValue": 16
+      },
+      "position": 3,
+      "id": "demo-002-q1-3"
+    },
+    {
+      "measure": "quant",
+      "templateId": "geo.polygon-angles",
+      "seed": 692104953,
+      "difficulty": "medium",
+      "contentArea": "geometry.polygons",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "What is the measure, in degrees, of each interior angle of a regular polygon with 10 sides?",
+      "explanationHtml": "The interior angles of an <em>n</em>-sided polygon sum to (<em>n</em> &minus; 2) &times; 180&deg; = 1440&deg;, so each interior angle of a regular 10-gon is 144&deg;. Exterior angles always sum to 360&deg;, so each is 360/10 = 36&deg;. The answer here is 144&deg;.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "180&deg;"
+        },
+        {
+          "id": "B",
+          "html": "18&deg;"
+        },
+        {
+          "id": "C",
+          "html": "144&deg;"
+        },
+        {
+          "id": "D",
+          "html": "36&deg;"
+        },
+        {
+          "id": "E",
+          "html": "1440&deg;"
+        }
+      ],
+      "answer": {
+        "correct": "C"
+      },
+      "_derived": {
+        "correctValue": 144
+      },
+      "position": 4,
+      "id": "demo-002-q1-4"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.normal-distribution",
+      "seed": 682027068,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.distributions",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A quantity is normally distributed with mean 61 and standard deviation 13. Approximately what percent of the distribution lies above 74?",
+      "explanationHtml": "74 is exactly 1 standard deviation above the mean. About 68% of a normal distribution lies within 1 standard deviation of the mean, leaving 32% split between the two tails. Half of that, about 16%, lies above. Reporting 32% forgets that the question asks for one tail only.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "20%"
+        },
+        {
+          "id": "B",
+          "html": "16%"
+        },
+        {
+          "id": "C",
+          "html": "32%"
+        },
+        {
+          "id": "D",
+          "html": "34%"
+        },
+        {
+          "id": "E",
+          "html": "68%"
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "correctValue": 16
+      },
+      "position": 5,
+      "id": "demo-002-q1-5"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.compound-interest",
+      "seed": 158180204,
+      "difficulty": "medium",
+      "contentArea": "arithmetic.percents",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "$500.00 is invested at 6% annual interest, compounded annually. What is the value of the investment after 2 years?",
+      "explanationHtml": "Compounding multiplies by (1 + 6/100) once per year: $500.00 &times; 1.1236 = $561.80. Simple interest would give $560.00, which is the distractor to watch for.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "$61.80"
+        },
+        {
+          "id": "B",
+          "html": "$565.60"
+        },
+        {
+          "id": "C",
+          "html": "$560.00"
+        },
+        {
+          "id": "D",
+          "html": "$561.80"
+        },
+        {
+          "id": "E",
+          "html": "$530.00"
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "correctValue": 561.8
+      },
+      "position": 6,
+      "id": "demo-002-q1-6"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.ratio-split",
+      "seed": 140207677,
+      "difficulty": "easy",
+      "contentArea": "arithmetic.ratios",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A sum of 135 is divided between two people in the ratio 6 : 3. How much does the person with the larger share receive?",
+      "explanationHtml": "The ratio splits the sum into 6 + 3 = 9 equal parts, so each part is 135 &divide; 9 = 15. The larger share is 6 parts, which is 6 &times; 15 = 90.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 90,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 90
+      },
+      "position": 7,
+      "id": "demo-002-q1-7"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.qc-expression-unknown",
+      "seed": 716240906,
+      "difficulty": "hard",
+      "contentArea": "algebra.inequalities",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<em>x</em> &gt; 0",
+      "explanationHtml": "Positivity is not enough. For <em>x</em> = 0.5, <em>x</em><sup>2</sup> = 0.25, so A is greater. For <em>x</em> = 3, <em>x</em><sup>2</sup> = 9, so B is greater. Squaring only increases a number when it is greater than 1, and the constraint allows both sides of 1, so the relationship cannot be determined. Testing only integers is what hides this.",
+      "type": "quantitative_comparison",
+      "quantityA": "<em>x</em>",
+      "quantityB": "<em>x</em><sup>2</sup>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "witnesses": [
+          {
+            "a": 0.5,
+            "b": 0.25
+          },
+          {
+            "a": 3,
+            "b": 9
+          }
+        ]
+      },
+      "position": 8,
+      "id": "demo-002-q1-8"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.sets-overlap",
+      "seed": 927647053,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.sets",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "In a group of 67 people, 44 play tennis, 33 play chess, and 19 play neither. How many play both tennis and chess?",
+      "explanationHtml": "By inclusion-exclusion, the number playing at least one is 67 &minus; 19 = 48. That equals 44 + 33 &minus; both, so both = 44 + 33 &minus; 48 = 29. Forgetting to subtract the \"neither\" group first is the common error.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 29,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 29
+      },
+      "position": 9,
+      "id": "demo-002-q1-9"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.prime-select",
+      "seed": 569390190,
+      "difficulty": "medium",
+      "contentArea": "arithmetic.number-properties",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Select <strong>all</strong> of the following that are prime numbers.",
+      "explanationHtml": "A prime has exactly two positive divisors. 19, 29 are prime. The others factor: 21 = 3 &times; 7, 39 = 3 &times; 13, 51 = 3 &times; 17, 91 = 7 &times; 13. Note that 91 = 7 &times; 13 and 87 = 3 &times; 29 both look prime at a glance.",
+      "type": "multiple_choice_multi",
+      "choices": [
+        {
+          "id": "A",
+          "html": "29"
+        },
+        {
+          "id": "B",
+          "html": "51"
+        },
+        {
+          "id": "C",
+          "html": "21"
+        },
+        {
+          "id": "D",
+          "html": "39"
+        },
+        {
+          "id": "E",
+          "html": "91"
+        },
+        {
+          "id": "F",
+          "html": "19"
+        }
+      ],
+      "answer": {
+        "correct": [
+          "A",
+          "F"
+        ]
+      },
+      "_derived": {
+        "correctValues": [
+          19,
+          29
+        ]
+      },
+      "position": 10,
+      "id": "demo-002-q1-10"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.standard-deviation-compare",
+      "seed": 646481872,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.statistics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "List <em>P</em> consists of 31, 35, 39. List <em>Q</em> consists of 25, 35, 45.",
+      "explanationHtml": "Both lists have the same mean, 35, and the same number of terms, so only the spread differs. <em>P</em> deviates by at most 4 from the mean while <em>Q</em> deviates by up to 10, so <em>Q</em> has the larger standard deviation and Quantity B is greater. No arithmetic is needed; the equal means make this a pure spread comparison.",
+      "type": "quantitative_comparison",
+      "quantityA": "The standard deviation of list <em>P</em>",
+      "quantityB": "The standard deviation of list <em>Q</em>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "a": 3.265986323710904,
+        "b": 8.16496580927726
+      },
+      "position": 11,
+      "id": "demo-002-q1-11"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.mean-vs-median",
+      "seed": 478016118,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.statistics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "List <em>L</em> consists of the numbers 236, 207, 218, 226, 204, 222, 957.",
+      "explanationHtml": "The mean is the sum divided by 7, which is 324.286. Sorting gives 204, 207, 218, 222, 226, 236, 957, so the median is 222. Since the mean is greater than the median, Quantity B is greater. The single large value 957 drags the mean up but barely moves the median, which is the whole idea being tested.",
+      "type": "quantitative_comparison",
+      "quantityA": "The median of the numbers in <em>L</em>",
+      "quantityB": "The average (arithmetic mean) of the numbers in <em>L</em>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "a": 222,
+        "b": 324.2857142857143
+      },
+      "position": 12,
+      "id": "demo-002-q1-12"
+    }
+  ],
+  "mix": {
+    "multiple_choice_single": 5,
+    "numeric_entry": 3,
+    "quantitative_comparison": 3,
+    "multiple_choice_multi": 1
+  }
+}

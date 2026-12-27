@@ -1,0 +1,494 @@
+{
+  "sectionKey": "q1",
+  "measure": "quant",
+  "sectionNumber": 1,
+  "tier": "medium",
+  "seed": "demo-001",
+  "questionCount": 12,
+  "timeMinutes": 21,
+  "questions": [
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q1",
+      "seed": 168048843,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>640</td><td>920</td><td>840</td><td>700</td></tr><tr><td>South</td><td>650</td><td>310</td><td>220</td><td>240</td></tr><tr><td>East</td><td>780</td><td>560</td><td>390</td><td>420</td></tr></tbody></table><p>From 2021 to 2022, units sold in the South region changed by approximately what percent?</p>",
+      "explanationHtml": "The South region went from 650 to 310, a change of -340. Percent change divides by the <em>original</em> value: -340 / 650 = -52.3%. Dividing by the new value 310 is the trap.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "-340%"
+        },
+        {
+          "id": "B",
+          "html": "52.3%"
+        },
+        {
+          "id": "C",
+          "html": "-26.2%"
+        },
+        {
+          "id": "D",
+          "html": "-52.3%"
+        },
+        {
+          "id": "E",
+          "html": "-109.7%"
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "correctValue": -52.3
+      },
+      "position": 1,
+      "id": "demo-001-q1-1"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.interpretation-set.q2",
+      "seed": 168048844,
+      "difficulty": "hard",
+      "contentArea": "data-analysis.interpretation",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "<p><strong>Units sold by region, 2021&ndash;2024</strong></p><table><thead><tr><th>Region</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody><tr><td>North</td><td>640</td><td>920</td><td>840</td><td>700</td></tr><tr><td>South</td><td>650</td><td>310</td><td>220</td><td>240</td></tr><tr><td>East</td><td>780</td><td>560</td><td>390</td><td>420</td></tr></tbody></table><p>What was the total number of units sold across all three regions in the year with the greatest combined sales?</p>",
+      "explanationHtml": "Column totals are 2021: 2070, 2022: 1790, 2023: 1450, 2024: 1360. The greatest is 2021 with 2070. Reading across a row instead of down a column is the error to avoid.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 2070,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 2070
+      },
+      "position": 2,
+      "id": "demo-001-q1-2"
+    },
+    {
+      "measure": "quant",
+      "templateId": "geo.qc-triangle-inequality",
+      "seed": 563351307,
+      "difficulty": "hard",
+      "contentArea": "geometry.triangles",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Two sides of a triangle have lengths 11 and 9.",
+      "explanationHtml": "The triangle inequality bounds the third side strictly between 2 and 20, but does not fix it. It could be 2.5, which is less than 11, or 19.5, which is greater. Both are valid triangles, so the relationship cannot be determined.",
+      "type": "quantitative_comparison",
+      "quantityA": "The length of the third side",
+      "quantityB": "11",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "D"
+      },
+      "_derived": {
+        "witnesses": [
+          {
+            "a": 2.5,
+            "b": 11
+          },
+          {
+            "a": 19.5,
+            "b": 11
+          }
+        ]
+      },
+      "position": 3,
+      "id": "demo-001-q1-3"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.function-eval",
+      "seed": 17069468,
+      "difficulty": "easy",
+      "contentArea": "algebra.functions",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "If <em>f</em>(<em>x</em>) = 1<em>x</em><sup>2</sup> &minus; 1<em>x</em> &minus; 4, what is the value of <em>f</em>(1)?",
+      "explanationHtml": "Substitute <em>x</em> = 1: 1(1)<sup>2</sup> &minus; 1(1) &minus; 4 = 1 &minus; 1 &minus; 4 = -4. Watch the sign when squaring a negative: (1)<sup>2</sup> = 1.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": -4,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": -4
+      },
+      "position": 4,
+      "id": "demo-001-q1-4"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.line-slope",
+      "seed": 434868735,
+      "difficulty": "easy",
+      "contentArea": "algebra.coordinate-geometry",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "In the <em>xy</em>-plane, what is the slope of the line through the points (-4, 0) and (8, -7)?",
+      "explanationHtml": "Slope is the change in <em>y</em> over the change in <em>x</em>: (-7 &minus; 0) / (8 &minus; -4) = -7/12 = -7/12. Inverting the fraction gives the reciprocal, a distractor above.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "0.4167"
+        },
+        {
+          "id": "B",
+          "html": "0.5833"
+        },
+        {
+          "id": "C",
+          "html": "-1.7143"
+        },
+        {
+          "id": "D",
+          "html": "-1.75"
+        },
+        {
+          "id": "E",
+          "html": "-0.5833"
+        }
+      ],
+      "answer": {
+        "correct": "E"
+      },
+      "_derived": {
+        "correctValue": -0.5833
+      },
+      "position": 5,
+      "id": "demo-001-q1-5"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.fraction-compare",
+      "seed": 418334880,
+      "difficulty": "easy",
+      "contentArea": "arithmetic.fractions",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "",
+      "explanationHtml": "Cross-multiply: 9 &times; 11 = 99 and 6 &times; 4 = 24. Since 99 > 24, Quantity A is greater. Cross-multiplication is safe here because both denominators are positive.",
+      "type": "quantitative_comparison",
+      "quantityA": "<sup>9</sup>&frasl;<sub>4</sub>",
+      "quantityB": "<sup>6</sup>&frasl;<sub>11</sub>",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "A"
+      },
+      "_derived": {
+        "a": 2.25,
+        "b": 0.5454545454545454
+      },
+      "position": 6,
+      "id": "demo-001-q1-6"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.prime-select",
+      "seed": 788569631,
+      "difficulty": "medium",
+      "contentArea": "arithmetic.number-properties",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "Select <strong>all</strong> of the following that are prime numbers.",
+      "explanationHtml": "A prime has exactly two positive divisors. 29, 43 are prime. The others factor: 33 = 3 &times; 11, 35 = 5 &times; 7, 39 = 3 &times; 13, 57 = 3 &times; 19. Note that 91 = 7 &times; 13 and 87 = 3 &times; 29 both look prime at a glance.",
+      "type": "multiple_choice_multi",
+      "choices": [
+        {
+          "id": "A",
+          "html": "43"
+        },
+        {
+          "id": "B",
+          "html": "57"
+        },
+        {
+          "id": "C",
+          "html": "33"
+        },
+        {
+          "id": "D",
+          "html": "29"
+        },
+        {
+          "id": "E",
+          "html": "35"
+        },
+        {
+          "id": "F",
+          "html": "39"
+        }
+      ],
+      "answer": {
+        "correct": [
+          "A",
+          "D"
+        ]
+      },
+      "_derived": {
+        "correctValues": [
+          29,
+          43
+        ]
+      },
+      "position": 7,
+      "id": "demo-001-q1-7"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.weighted-average",
+      "seed": 761274006,
+      "difficulty": "medium",
+      "contentArea": "data-analysis.statistics",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "One class of 30 students has an average score of 70. Another class of 19 students has an average score of 79. What is the average score of all 49 students combined?",
+      "explanationHtml": "Weight by group size, do not average the averages. Total points are 30 &times; 70 + 19 &times; 79 = 3601, over 49 students, giving 73.49. The plain average of 70 and 79 is 74.5, which is only correct when the groups are the same size.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "149"
+        },
+        {
+          "id": "B",
+          "html": "9"
+        },
+        {
+          "id": "C",
+          "html": "73.49"
+        },
+        {
+          "id": "D",
+          "html": "74.49"
+        },
+        {
+          "id": "E",
+          "html": "74.5"
+        }
+      ],
+      "answer": {
+        "correct": "C"
+      },
+      "_derived": {
+        "correctValue": 73.49
+      },
+      "position": 8,
+      "id": "demo-001-q1-8"
+    },
+    {
+      "measure": "quant",
+      "templateId": "arith.compound-interest",
+      "seed": 323110725,
+      "difficulty": "medium",
+      "contentArea": "arithmetic.percents",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "$6500.00 is invested at 5% annual interest, compounded annually. What is the value of the investment after 3 years?",
+      "explanationHtml": "Compounding multiplies by (1 + 5/100) once per year: $6500.00 &times; 1.157625 = $7524.56. Simple interest would give $7475.00, which is the distractor to watch for.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "$1024.56"
+        },
+        {
+          "id": "B",
+          "html": "$7524.56"
+        },
+        {
+          "id": "C",
+          "html": "$7475.00"
+        },
+        {
+          "id": "D",
+          "html": "$7549.75"
+        },
+        {
+          "id": "E",
+          "html": "$6825.00"
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "correctValue": 7524.56
+      },
+      "position": 9,
+      "id": "demo-001-q1-9"
+    },
+    {
+      "measure": "quant",
+      "templateId": "data.probability-simple",
+      "seed": 544461068,
+      "difficulty": "easy",
+      "contentArea": "data-analysis.probability",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A bag contains 3 red marbles, 2 blue marbles, and 3 green marbles. One marble is drawn at random. What is the probability that it is red?",
+      "explanationHtml": "There are 8 marbles in total and 3 are red, so the probability is 3/8 = <sup>3</sup>&frasl;<sub>8</sub>. Dividing by the number of non-red marbles (5) instead of the total is the usual slip, and gives <sup>3</sup>&frasl;<sub>5</sub>.",
+      "type": "multiple_choice_single",
+      "choices": [
+        {
+          "id": "A",
+          "html": "<sup>3</sup>&frasl;<sub>7</sub>"
+        },
+        {
+          "id": "B",
+          "html": "<sup>3</sup>&frasl;<sub>8</sub>"
+        },
+        {
+          "id": "C",
+          "html": "<sup>5</sup>&frasl;<sub>8</sub>"
+        },
+        {
+          "id": "D",
+          "html": "<sup>1</sup>&frasl;<sub>4</sub>"
+        },
+        {
+          "id": "E",
+          "html": "<sup>3</sup>&frasl;<sub>5</sub>"
+        }
+      ],
+      "answer": {
+        "correct": "B"
+      },
+      "_derived": {
+        "correctValue": "<sup>3</sup>&frasl;<sub>8</sub>"
+      },
+      "position": 10,
+      "id": "demo-001-q1-10"
+    },
+    {
+      "measure": "quant",
+      "templateId": "geo.pythagorean",
+      "seed": 185285499,
+      "difficulty": "easy",
+      "contentArea": "geometry.triangles",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+      "explanationHtml": "By the Pythagorean theorem, 5<sup>2</sup> + 12<sup>2</sup> = 25 + 144 = 169, so the hypotenuse is 13. This is the 5-12-13 triple.",
+      "type": "numeric_entry",
+      "choices": [],
+      "answer": {
+        "value": 13,
+        "tolerance": 0,
+        "unit": null,
+        "isFraction": false
+      },
+      "_derived": {
+        "value": 13
+      },
+      "position": 11,
+      "id": "demo-001-q1-11"
+    },
+    {
+      "measure": "quant",
+      "templateId": "alg.qc-linear-determined",
+      "seed": 209594597,
+      "difficulty": "medium",
+      "contentArea": "algebra.linear-equations",
+      "calculatorAllowed": true,
+      "provenance": "authored",
+      "license": "owned",
+      "stemHtml": "2<em>x</em> &minus; 8 = -4",
+      "explanationHtml": "Solve first: 2<em>x</em> = 4, so <em>x</em> = 2. Comparing 2 with 2: they are equal. The equation fully determines <em>x</em>, so D is wrong here however tempting an unknown looks.",
+      "type": "quantitative_comparison",
+      "quantityA": "<em>x</em>",
+      "quantityB": "2",
+      "choices": [
+        {
+          "id": "A",
+          "html": "Quantity A is greater."
+        },
+        {
+          "id": "B",
+          "html": "Quantity B is greater."
+        },
+        {
+          "id": "C",
+          "html": "The two quantities are equal."
+        },
+        {
+          "id": "D",
+          "html": "The relationship cannot be determined from the information given."
+        }
+      ],
+      "answer": {
+        "correct": "C"
+      },
+      "_derived": {
+        "a": 2,
+        "b": 2
+      },
+      "position": 12,
+      "id": "demo-001-q1-12"
+    }
+  ],
+  "mix": {
+    "multiple_choice_single": 5,
+    "numeric_entry": 3,
+    "quantitative_comparison": 3,
+    "multiple_choice_multi": 1
+  }
+}

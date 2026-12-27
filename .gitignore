@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Large fetched corpora.
+#
+# These are inputs to the build, not source. The WordNet release is 12.3 MB and
+# the Gutenberg catalog is a full dump of every book on the site; both are
+# re-downloadable from a stable URL by the fetcher that wrote them, and neither
+# is edited by hand. What IS tracked is everything derived from them:
+# content/generated/lexicon.json, and content/raw/gutenberg/shortlist.jsonl.
+content/raw/wordnet/
+content/raw/gutenberg/pg_catalog.csv
+content/raw/gutenberg/pg_catalog.csv.gz
+
+# Local editor and OS noise
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets, in case any ever land here
+.env
+.env.*
+*.pem
+credentials.json

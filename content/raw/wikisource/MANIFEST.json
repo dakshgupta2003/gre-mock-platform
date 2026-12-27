@@ -1,0 +1,18 @@
+{
+  "source": "wikisource",
+  "fetchedAt": "2026-12-25T20:38:09.011Z",
+  "worksPulled": [
+    "On Liberty",
+    "Essays: First Series",
+    "On the Origin of Species (1859)",
+    "Science and Culture, and Other Essays",
+    "The Theory of the Leisure Class",
+    "The Souls of Black Folk",
+    "A Vindication of the Rights of Woman",
+    "Pragmatism: A New Name for Some Old Ways of Thinking",
+    "The Economic Consequences of the Peace",
+    "The Problems of Philosophy"
+  ],
+  "passagesKept": 32,
+  "note": "Underlying works are public domain in the US. The Wikisource transcription layer is CC BY-SA 4.0; attribute Wikisource if the bank is ever published."
+}

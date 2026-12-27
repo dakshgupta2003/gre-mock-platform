@@ -1,0 +1,11 @@
+{
+  "source": "europepmc",
+  "fetchedAt": "2026-12-25T20:52:22.966Z",
+  "licenseFilter": "(LICENSE:\"cc by\" OR LICENSE:\"cc0\") AND OPEN_ACCESS:y AND IN_EPMC:y AND HAS_FT:y",
+  "articlesSearched": 111,
+  "passagesKept": 54,
+  "licenses": [
+    "cc by"
+  ],
+  "note": "All records are CC BY or CC0 per the search filter. Questions must still be written per passage."
+}
