@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { Attempt, ScoreReport as Report } from '../types';
-import { AWA_LEVELS, TYPE_LABELS, deliveredQuestions } from '../lib/report';
+import { AWA_SCALE, TYPE_LABELS, deliveredQuestions } from '../lib/report';
 import { QuestionView } from './QuestionView';
 import { isCorrect } from '../lib/grade';
 
@@ -90,24 +90,31 @@ export function ScoreReportView({ attempt, report, onSelfScore, onHome }: {
         <h2 className="mb-2 text-lg font-semibold">Score your essay</h2>
         <p className="mb-3 text-sm text-neutral-600">
           Analytical Writing is not machine-scored here. Read your response against the official score-level
-          descriptions and choose the level that fits. The headlines below are summaries; the full descriptions are
-          published by ETS at{' '}
+          descriptions and choose the score that fits. ETS reports this measure from 0 to 6 in half-point
+          increments, so the halves are selectable even though ETS describes only the whole points. The headlines
+          below are summaries; the full descriptions are published by ETS at{' '}
           <a className="text-blue-700 underline" target="_blank" rel="noreferrer"
             href="https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/scoring.html">
             ets.org
           </a>.
         </p>
         <div className="space-y-1">
-          {AWA_LEVELS.map((l) => (
-            <button key={l.score} onClick={() => onSelfScore(l.score)}
-              className={[
-                'flex w-full items-start gap-3 border px-3 py-2 text-left text-sm',
-                report.awa.selfScore === l.score ? 'border-blue-600 bg-blue-50' : 'border-neutral-300 bg-white hover:border-neutral-500',
-              ].join(' ')}>
-              <span className="w-6 shrink-0 font-semibold tabular-nums">{l.score}</span>
-              <span className="text-neutral-700">{l.headline}</span>
-            </button>
-          ))}
+          {AWA_SCALE.map((l) => {
+            const half = l.score % 1 !== 0;
+            return (
+              <button key={l.score} onClick={() => onSelfScore(l.score)}
+                className={[
+                  'flex w-full items-start gap-3 border px-3 py-2 text-left text-sm',
+                  report.awa.selfScore === l.score ? 'border-blue-600 bg-blue-50' : 'border-neutral-300 bg-white hover:border-neutral-500',
+                  // Half-points are real reported scores but carry no published
+                  // description, so they sit visually between the levels.
+                  half ? 'pl-8 text-neutral-500' : '',
+                ].join(' ')}>
+                <span className="w-8 shrink-0 font-semibold tabular-nums">{l.score}</span>
+                <span className={half ? 'italic' : 'text-neutral-700'}>{l.headline}</span>
+              </button>
+            );
+          })}
         </div>
       </section>
       ) : null}

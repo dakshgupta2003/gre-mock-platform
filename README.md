@@ -136,6 +136,23 @@ verbal section 1 and 8 of 15 in section 2, with no repeats between them, and the
 review screen showed the key in green, the chosen answer in red, and the
 explanation's letters pointing at the right choices.
 
+## Geometry figures
+
+Geometry items carry a generated SVG diagram, built by `tools/generate/figures.mjs`
+from the same values that render the stem, so a figure cannot disagree with its
+question. They follow ETS's convention: drawn to scale for lines and angles, with
+a "Figure not drawn to scale" note only where that is impossible, as on a solid
+drawn in perspective. Coordinate planes are always to scale.
+
+Seven of the nine geometry templates have one. `geo.qc-triangle-inequality`
+deliberately has none: it asks about a third side the given information does not
+fix, so drawing any particular length would contradict its answer, which is that
+the relationship cannot be determined.
+
+The item validator checks each figure for a viewBox, an `<svg>` root, a `<title>`
+for screen readers, and the absence of `NaN` or `undefined` — a bad number in an
+SVG path throws nothing and simply draws the wrong shape.
+
 ## What this is not
 
 **Scaled scores are estimates.** ETS does not publish its raw-to-scaled
@@ -162,10 +179,14 @@ stripped with their citations, leaving sentences like "demonstrates that
 exclusionary orientations are not confined". Both need a fetcher fix, not a text
 patch.
 
-**Difficulty tags are authored judgement**, not calibration. They should be
+**Difficulty tags are not calibrated.** They should be
 re-tagged from real accuracy data once there are attempts to learn from.
 
-**No geometry figures.** Geometry items are stated in words and numbers.
+**Difficulty tags are authored judgement**, not calibration, and ETS's own
+scoring makes that matter less than it looks: "Within each section, all
+questions contribute equally to the final score," so difficulty affects the
+score through section-level routing and equating, never through per-question
+weighting.
 
 ## Layout
 

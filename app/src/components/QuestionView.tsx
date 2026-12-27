@@ -29,6 +29,15 @@ export function QuestionView({ question: q, passage, response, onChange, review 
     <div className="qbody max-w-3xl">
       {q.stemHtml ? <Html html={q.stemHtml} className="mb-4 leading-relaxed" /> : null}
 
+      {/* The figure sits between the stem and the answer area, where the real
+          test puts it, and is centred rather than stretched: an SVG scaled to
+          the full column width would draw a triangle the size of the screen. */}
+      {q.figureSvg ? (
+        <figure className="mb-5 flex justify-center text-neutral-800">
+          <Html html={q.figureSvg} />
+        </figure>
+      ) : null}
+
       {q.type === 'quantitative_comparison' ? <QcQuantities q={q} /> : null}
 
       {q.type === 'text_completion'

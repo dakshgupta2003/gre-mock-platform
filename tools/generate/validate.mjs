@@ -29,6 +29,18 @@ export function validateItem(item) {
   const text = `${item.stemHtml} ${item.explanationHtml} ${item.quantityA ?? ''} ${item.quantityB ?? ''}`;
   if (/\$\{|\bundefined\b|\bNaN\b|\[object Object\]/.test(text)) E('rendered text contains undefined/NaN/placeholder');
 
+  // A figure fails differently from text: a NaN in a path or a width leaves the
+  // SVG syntactically fine and visually empty or wrong, with nothing thrown. So
+  // the same placeholder check runs over the figure, plus a check that it is an
+  // SVG root at all and declares a viewBox, without which it will not scale.
+  if (item.figureSvg !== undefined) {
+    const fig = String(item.figureSvg);
+    if (!/^<svg\b/.test(fig)) E('figureSvg does not start with an <svg> element');
+    if (!/viewBox="[^"]+"/.test(fig)) E('figureSvg has no viewBox');
+    if (/\$\{|\bundefined\b|\bNaN\b|\[object Object\]/.test(fig)) E('figureSvg contains undefined/NaN/placeholder');
+    if (!/<title>/.test(fig)) E('figureSvg has no <title> for screen readers');
+  }
+
   if (item.type === 'quantitative_comparison') {
     if (!item.quantityA || !item.quantityB) E('QC missing a quantity');
     if (item.choices?.length !== 4) E(`QC must have exactly 4 choices, got ${item.choices?.length}`);

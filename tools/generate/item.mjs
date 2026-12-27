@@ -30,6 +30,10 @@ function base(spec, extra) {
     license: 'owned',
     stemHtml: spec.stem,
     explanationHtml: spec.explanation,
+    // An optional SVG diagram, built from the same values that render the stem.
+    // Omitted rather than set to null when a template has no figure, so that an
+    // item without one carries no empty field through the bundle.
+    ...(spec.figure ? { figureSvg: spec.figure } : {}),
     ...extra,
   };
 }

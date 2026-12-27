@@ -110,6 +110,11 @@ export const TYPE_LABELS: Record<string, string> = {
  * Official Analytical Writing score-level descriptions are published by ETS and
  * are the right thing to self-score against. Paraphrased headlines only, with a
  * link to the source, since the full descriptions are ETS's text.
+ *
+ * ETS describes one level per whole point, but that is not the reported scale:
+ * "The reported Analytical Writing score ranges from 0 to 6, in half-point
+ * increments." So the descriptions below anchor the whole points, and a
+ * half-point sits between two of them - see AWA_SCALE.
  */
 export const AWA_LEVELS = [
   { score: 6, headline: 'Sustained, insightful analysis with compelling support and fluent control of language.' },
@@ -120,3 +125,19 @@ export const AWA_LEVELS = [
   { score: 1, headline: 'Fundamental deficiencies in analysis and in control of language.' },
   { score: 0, headline: 'Off-topic, in a foreign language, or not an attempt at the assigned task.' },
 ];
+
+/**
+ * Every score the Analytical Writing measure can actually be reported as: 0 to 6
+ * in half-point steps. Built high to low so it reads like the level list above.
+ *
+ * A half-point carries no description of its own, because ETS publishes none;
+ * it means the response sits between the two whole levels it falls between,
+ * which is what the UI says for it.
+ */
+export const AWA_SCALE: { score: number; headline: string }[] = Array.from({ length: 13 }, (_, i) => {
+  const score = 6 - i * 0.5;
+  const whole = AWA_LEVELS.find((l) => l.score === score);
+  if (whole) return { score, headline: whole.headline };
+  const lower = Math.floor(score);
+  return { score, headline: `Between the level ${lower} and level ${lower + 1} descriptions.` };
+});

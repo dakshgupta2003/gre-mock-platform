@@ -32,6 +32,12 @@ export interface Question {
   difficulty: Difficulty;
   contentArea: string;
   stemHtml?: string;
+  /**
+   * An SVG diagram, generated from the same values as the stem. Present on most
+   * geometry items; absent everywhere else, including on the one geometry item
+   * whose answer is that the figure cannot be determined.
+   */
+  figureSvg?: string;
   passageId?: string;
   quantityA?: string;
   quantityB?: string;

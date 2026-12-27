@@ -1,10 +1,22 @@
 /**
- * Geometry templates. GRE geometry is formula-driven and figures are "not
- * drawn to scale", so these are stated in words and numbers rather than
- * depending on a rendered diagram.
+ * Geometry templates.
+ *
+ * Each item carries an SVG figure built by ../figures.mjs from the same values
+ * that render its stem, so the diagram cannot disagree with the question. The
+ * figures follow ETS's convention: drawn to scale for lines and angles, except
+ * where that is impossible (a solid in perspective), which is marked.
+ *
+ * One template has no figure on purpose. geo.qc-triangle-inequality asks about a
+ * third side that the given information does not fix; any drawing of it would
+ * show one particular length and so contradict the answer, which is that the
+ * relationship cannot be determined.
  */
 import { qc, qcIndeterminate, mcSingle, numericEntry } from '../item.mjs';
 import { round } from '../rng.mjs';
+import {
+  circleFigure, coordinatePlane, cylinderFigure, rectangleFigure,
+  regularPolygon, rightTriangle, similarTriangles, squareFigure,
+} from '../figures.mjs';
 
 const num = (x) => `${round(x, 3)}`;
 const PYTH = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [9, 12, 15], [6, 8, 10], [20, 21, 29]];
@@ -24,6 +36,10 @@ export const geometryTemplates = [
         stem: findHyp
           ? `A right triangle has legs of length ${a * k} and ${b * k}. What is the length of the hypotenuse?`
           : `A right triangle has a hypotenuse of length ${c * k} and one leg of length ${a * k}. What is the length of the other leg?`,
+        figure: rightTriangle({
+          legA: a * k, legB: b * k, hyp: c * k,
+          unknown: findHyp ? 'hyp' : 'legB',
+        }),
         value,
         explanation: findHyp
           ? `By the Pythagorean theorem, ${a * k}<sup>2</sup> + ${b * k}<sup>2</sup> = ${(a * k) ** 2} + ${(b * k) ** 2} = ${(c * k) ** 2}, so the hypotenuse is ${value}. This is the ${a}-${b}-${c} triple${k > 1 ? ` scaled by ${k}` : ''}.`
@@ -43,6 +59,7 @@ export const geometryTemplates = [
       return mcSingle({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `A circle has radius ${r}. What is its ${wantArea ? 'area' : 'circumference'}?`,
+        figure: circleFigure({ radius: r }),
         correctValue: wantArea ? r * r : 2 * r,
         distractors: [
           wantArea ? 2 * r : r * r,       // swapped formula
@@ -67,6 +84,7 @@ export const geometryTemplates = [
       return numericEntry({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `A rectangle has width ${w} and height ${h}. What is its ${askPerimeter ? 'perimeter' : 'area'}?`,
+        figure: rectangleFigure({ width: w, height: h }),
         value,
         explanation: askPerimeter
           ? `Perimeter is 2(width + height) = 2(${w} + ${h}) = ${value}. Its area would be ${w * h}, a different quantity.`
@@ -88,6 +106,7 @@ export const geometryTemplates = [
       return mcSingle({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `What is the measure, in degrees, of each ${askInterior ? 'interior' : 'exterior'} angle of a regular polygon with ${n} sides?`,
+        figure: regularPolygon({ n }),
         correctValue: value,
         distractors: [
           askInterior ? round(360 / n, 4) : round(each, 4),
@@ -112,6 +131,7 @@ export const geometryTemplates = [
       return numericEntry({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `In the <em>xy</em>-plane, what is the distance between the points (${x1}, ${y1}) and (${x2}, ${y2})?`,
+        figure: coordinatePlane({ points: [[x1, y1], [x2, y2]] }),
         value: c,
         explanation: `The distance formula gives &radic;((${x2} &minus; ${x1})<sup>2</sup> + (${y2} &minus; ${y1})<sup>2</sup>) = &radic;(${a ** 2} + ${b ** 2}) = &radic;${c ** 2} = ${c}. The horizontal and vertical gaps are ${a} and ${b}, the legs of a ${a}-${b}-${c} right triangle.`,
       });
@@ -127,6 +147,7 @@ export const geometryTemplates = [
       return mcSingle({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `A right circular cylinder has radius ${r} and height ${h}. What is its volume?`,
+        figure: cylinderFigure({ radius: r, height: h }),
         correctValue: r * r * h,
         distractors: [
           2 * r * h,          // used circumference
@@ -152,6 +173,7 @@ export const geometryTemplates = [
       return mcSingle({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `Two similar triangles have corresponding sides in the ratio 1 : ${k}. The area of the smaller triangle is ${areaSmall}. What is the area of the larger triangle?`,
+        figure: similarTriangles({ k }),
         correctValue: areaBig,
         distractors: [
           areaSmall * k,          // scaled linearly - the main trap
@@ -204,6 +226,7 @@ export const geometryTemplates = [
       return qc({
         templateId: this.id, seed, difficulty, contentArea: this.contentArea, rng,
         stem: `A square has side length ${s}.`,
+        figure: squareFigure({ side: s }),
         quantityA: areaFirst ? 'The area of the square' : 'The perimeter of the square',
         quantityB: areaFirst ? 'The perimeter of the square' : 'The area of the square',
         a: areaFirst ? s * s : 4 * s,
