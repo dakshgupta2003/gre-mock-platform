@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "salt": "cf99640327eb2ea8541bc46a6b17b744",
+  "allow": [
+    "3eb6f42aa730ccd198c20e163b46e0b71c1c9a1557728ec755d03041ed53f6d7",
+    "8fd423085d097d085b6aac2ebe64d4311827cdc741facf85c6d072ca43610db4"
+  ]
+}

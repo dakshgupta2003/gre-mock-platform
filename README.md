@@ -31,6 +31,48 @@ rooted at `/`, which 404 there and leave a blank page.
 Attempts are stored in the browser, so the published site keeps its own history,
 separate from anything recorded against localhost.
 
+## The network gate
+
+The published copy checks the visitor's network on load and shows a refusal
+screen to anything not on the allow-list.
+
+**Be clear about what this is.** The site is static, so the check runs in the
+visitor's own browser. Anyone who opens the developer tools, or who simply
+requests `assets/index-*.js` directly, walks straight past it. It is a closed
+door, not a locked one. For a lock, the check has to happen before the files are
+sent, which needs something in front of them &mdash; Cloudflare Access on a
+private repository, for instance.
+
+Addresses are stored as salted SHA-256 hashes so that a public repository does
+not publish a home network in the clear. That is worth less than it sounds:
+IPv4 has about four billion addresses and a /24 about sixteen million, so the
+plaintext is recoverable by brute force in minutes. It hides the address from a
+reader, not from an adversary.
+
+It allow-lists network **prefixes**, not single addresses, because a single
+address is not stable. A home IPv4 is reassigned on reconnect, and an IPv6
+interface identifier is a privacy address the operating system rotates, often
+daily. Matching the IPv4 /24 and the IPv6 /64 survives both. Both families are
+registered, because a browser may reach the site over either &mdash; this one
+connects over IPv6, so an IPv4-only list would have locked out the very machine
+it was meant to admit.
+
+**A different network means no access**, by design. That includes a phone on
+mobile data, another Wi-Fi network, and this network after the ISP moves it to a
+different range. The refusal screen prints the address it saw so it can be added.
+
+```
+node tools/make-access-config.mjs             # allow the machine running this
+node tools/make-access-config.mjs 203.0.113.9 # allow a specific address
+node tools/make-access-config.mjs --off       # turn the gate off
+```
+
+Then rebuild and redeploy as above. Two failure modes are deliberately open
+rather than closed: a missing `access.json`, and a failure of the third-party
+address lookup, which shows an explanatory screen instead of a refusal. Locking
+the owner out over a deployment slip or someone else's outage would be worse
+than serving the page.
+
 If you change the question bank or the word list, rebuild the generated content
 first:
 
