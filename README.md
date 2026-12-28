@@ -3,6 +3,8 @@
 A local-first, single-user web app for GRE General Test practice, in the current
 ETS format. No ETS material is reproduced anywhere.
 
+**Live:** https://dakshgupta2003.github.io/gre-mock-platform/
+
 ## Run it
 
 ```
@@ -11,6 +13,23 @@ npm run dev --prefix app
 ```
 
 Then open http://localhost:5173.
+
+## Publishing it
+
+GitHub Pages serves this repository's `docs/` folder on the `main` branch. To
+update the published site, rebuild and copy:
+
+```
+npm run build:pages --prefix app
+```
+
+then replace `docs/` with the contents of `app/dist/`, keeping `docs/.nojekyll`,
+and commit. The separate `build:pages` script exists because Pages serves a
+project site from a subpath: an ordinary `npm run build` produces asset URLs
+rooted at `/`, which 404 there and leave a blank page.
+
+Attempts are stored in the browser, so the published site keeps its own history,
+separate from anything recorded against localhost.
 
 If you change the question bank or the word list, rebuild the generated content
 first:
